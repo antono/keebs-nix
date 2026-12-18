@@ -58,18 +58,29 @@
     };
   };
 
+  macros {
+    latin_home: latin_home {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      bindings = <&macro_tap &to DEF &kp CAPS>;
+    };
+  };
+
   combos {
     compatible = "zmk,combos";
     timeout-ms = <20>;
     require-prior-idle-ms = <250>;
 
-    combo_caps {
+    // Layout chords (index + pinky, mirrored): select a layout, never toggle.
+    // Needs xkb grp:caps_select: Caps -> first layout, Shift+Caps -> last.
+    combo_cyrillic {
       key-positions = <19 22>;
-      bindings = <&kp CLCK>;
+      bindings = <&kp LS(CAPS)>;
     };
-    combo_default_layer {
+    combo_latin {
+      // Back to the default layer and Latin layout.
       key-positions = <13 16>;
-      bindings = <&to DEF>;
+      bindings = <&latin_home>;
     };
     combo_rshift {
       key-positions = <39 40>;

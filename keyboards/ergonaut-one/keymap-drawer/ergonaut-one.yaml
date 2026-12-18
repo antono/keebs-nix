@@ -174,5 +174,6 @@ layers:
   - {t: ▽, type: trans}
 combos:
 - p: [19, 22]
-  k: CLCK
-  draw_separate: true
+  k: Sft+Caps Lock
+- p: [13, 16]
+  k: Caps Lock

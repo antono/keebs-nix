@@ -33,9 +33,15 @@
         timeout-ms = <20>;
         require-prior-idle-ms = <250>;
 
-        combo_caps {
+        // Layout chords (index + pinky, mirrored): select a layout, never toggle.
+        // Needs xkb grp:caps_select: Caps -> first layout, Shift+Caps -> last.
+        combo_cyrillic {
             key-positions = <19 22>;
-            bindings = <&kp CLCK>;
+            bindings = <&kp LS(CAPS)>;
+        };
+        combo_latin {
+            key-positions = <13 16>;
+            bindings = <&kp CAPS>;
         };
     };
 
