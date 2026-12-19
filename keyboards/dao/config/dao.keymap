@@ -8,6 +8,10 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
 
+// Ultra = Super+Ctrl+Alt+Shift: app chords; what each letter does is
+// defined on the host, not in the firmware.
+#define ULTRA(k) LC(LS(LA(LG(k))))
+
 #define DEF 0
 #define LWR 1
 #define RSE 2
@@ -42,6 +46,68 @@
         combo_latin {
             key-positions = <13 16>;
             bindings = <&kp CAPS>;
+        };
+        // App chords: three adjacent keys -> Ultra+letter.
+        combo_ultra_g {
+            // J K L (right home)
+            key-positions = <19 20 21>;
+            bindings = <&kp ULTRA(G)>;
+        };
+        combo_ultra_f {
+            // S D F (left home)
+            key-positions = <14 15 16>;
+            bindings = <&kp ULTRA(F)>;
+        };
+        combo_ultra_t {
+            // U I O (right top)
+            key-positions = <7 8 9>;
+            bindings = <&kp ULTRA(T)>;
+        };
+        combo_ultra_c {
+            // W E R (left top)
+            key-positions = <2 3 4>;
+            bindings = <&kp ULTRA(C)>;
+        };
+        combo_ultra_a {
+            // M , . (right bottom)
+            key-positions = <31 32 33>;
+            bindings = <&kp ULTRA(A)>;
+        };
+        combo_ultra_b {
+            // X C V (left bottom)
+            key-positions = <26 27 28>;
+            bindings = <&kp ULTRA(B)>;
+        };
+        // Spare chords (index + ring, middle skipped) -> Ultra+letter; not mapped yet.
+        combo_slot_wr {
+            // W + R (left top)
+            key-positions = <2 4>;
+            bindings = <&kp ULTRA(W)>;
+        };
+        combo_slot_sf {
+            // S + F (left home)
+            key-positions = <14 16>;
+            bindings = <&kp ULTRA(S)>;
+        };
+        combo_slot_xv {
+            // X + V (left bottom)
+            key-positions = <26 28>;
+            bindings = <&kp ULTRA(V)>;
+        };
+        combo_slot_uo {
+            // U + O (right top)
+            key-positions = <7 9>;
+            bindings = <&kp ULTRA(O)>;
+        };
+        combo_slot_jl {
+            // J + L (right home)
+            key-positions = <19 21>;
+            bindings = <&kp ULTRA(L)>;
+        };
+        combo_slot_md {
+            // M + . (right bottom)
+            key-positions = <31 33>;
+            bindings = <&kp ULTRA(M)>;
         };
     };
 

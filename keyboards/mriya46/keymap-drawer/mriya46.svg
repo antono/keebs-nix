@@ -357,6 +357,78 @@ path.combo { stroke: #7f7f7f; }
 <tspan x="224" dy="-0.6em">Caps</tspan><tspan x="224" dy="1.2em">Lock</tspan>
 </text>
 </g>
+<g class="combo combopos-2">
+<path d="M812,93 l-37,3" class="combo"/>
+<path d="M812,93 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="80" width="28" height="26" class="combo"/>
+<text x="812" y="93" class="combo tap">Hyper+G</text>
+</g>
+<g class="combo combopos-3">
+<path d="M252,93 l-37,3" class="combo"/>
+<path d="M252,93 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="80" width="28" height="26" class="combo"/>
+<text x="252" y="93" class="combo tap">Hyper+F</text>
+</g>
+<g class="combo combopos-4">
+<path d="M812,37 l-37,3" class="combo"/>
+<path d="M812,37 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="24" width="28" height="26" class="combo"/>
+<text x="812" y="37" class="combo tap">Hyper+T</text>
+</g>
+<g class="combo combopos-5">
+<path d="M252,37 l-37,3" class="combo"/>
+<path d="M252,37 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="24" width="28" height="26" class="combo"/>
+<text x="252" y="37" class="combo tap">Hyper+C</text>
+</g>
+<g class="combo combopos-6">
+<path d="M812,149 l-37,3" class="combo"/>
+<path d="M812,149 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="136" width="28" height="26" class="combo"/>
+<text x="812" y="149" class="combo tap">Hyper+A</text>
+</g>
+<g class="combo combopos-7">
+<path d="M252,149 l-37,3" class="combo"/>
+<path d="M252,149 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="136" width="28" height="26" class="combo"/>
+<text x="252" y="149" class="combo tap">Hyper+B</text>
+</g>
+<g class="combo combopos-8">
+<path d="M252,42 l-37,0" class="combo"/>
+<path d="M252,42 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="29" width="28" height="26" class="combo"/>
+<text x="252" y="42" class="combo tap">Hyper+W</text>
+</g>
+<g class="combo combopos-9">
+<path d="M252,98 l-37,0" class="combo"/>
+<path d="M252,98 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="85" width="28" height="26" class="combo"/>
+<text x="252" y="98" class="combo tap">Hyper+S</text>
+</g>
+<g class="combo combopos-10">
+<path d="M252,154 l-37,0" class="combo"/>
+<path d="M252,154 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="141" width="28" height="26" class="combo"/>
+<text x="252" y="154" class="combo tap">Hyper+V</text>
+</g>
+<g class="combo combopos-11">
+<path d="M812,42 l-37,0" class="combo"/>
+<path d="M812,42 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="29" width="28" height="26" class="combo"/>
+<text x="812" y="42" class="combo tap">Hyper+O</text>
+</g>
+<g class="combo combopos-12">
+<path d="M812,98 l-37,0" class="combo"/>
+<path d="M812,98 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="85" width="28" height="26" class="combo"/>
+<text x="812" y="98" class="combo tap">Hyper+L</text>
+</g>
+<g class="combo combopos-13">
+<path d="M812,154 l-37,0" class="combo"/>
+<path d="M812,154 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="141" width="28" height="26" class="combo"/>
+<text x="812" y="154" class="combo tap">Hyper+M</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 342)" class="layer-SYM">
@@ -569,6 +641,78 @@ path.combo { stroke: #7f7f7f; }
 <text x="224" y="108" class="combo tap">
 <tspan x="224" dy="-0.6em">Caps</tspan><tspan x="224" dy="1.2em">Lock</tspan>
 </text>
+</g>
+<g class="combo combopos-2">
+<path d="M812,93 l-37,3" class="combo"/>
+<path d="M812,93 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="80" width="28" height="26" class="combo"/>
+<text x="812" y="93" class="combo tap">Hyper+G</text>
+</g>
+<g class="combo combopos-3">
+<path d="M252,93 l-37,3" class="combo"/>
+<path d="M252,93 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="80" width="28" height="26" class="combo"/>
+<text x="252" y="93" class="combo tap">Hyper+F</text>
+</g>
+<g class="combo combopos-4">
+<path d="M812,37 l-37,3" class="combo"/>
+<path d="M812,37 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="24" width="28" height="26" class="combo"/>
+<text x="812" y="37" class="combo tap">Hyper+T</text>
+</g>
+<g class="combo combopos-5">
+<path d="M252,37 l-37,3" class="combo"/>
+<path d="M252,37 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="24" width="28" height="26" class="combo"/>
+<text x="252" y="37" class="combo tap">Hyper+C</text>
+</g>
+<g class="combo combopos-6">
+<path d="M812,149 l-37,3" class="combo"/>
+<path d="M812,149 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="136" width="28" height="26" class="combo"/>
+<text x="812" y="149" class="combo tap">Hyper+A</text>
+</g>
+<g class="combo combopos-7">
+<path d="M252,149 l-37,3" class="combo"/>
+<path d="M252,149 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="136" width="28" height="26" class="combo"/>
+<text x="252" y="149" class="combo tap">Hyper+B</text>
+</g>
+<g class="combo combopos-8">
+<path d="M252,42 l-37,0" class="combo"/>
+<path d="M252,42 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="29" width="28" height="26" class="combo"/>
+<text x="252" y="42" class="combo tap">Hyper+W</text>
+</g>
+<g class="combo combopos-9">
+<path d="M252,98 l-37,0" class="combo"/>
+<path d="M252,98 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="85" width="28" height="26" class="combo"/>
+<text x="252" y="98" class="combo tap">Hyper+S</text>
+</g>
+<g class="combo combopos-10">
+<path d="M252,154 l-37,0" class="combo"/>
+<path d="M252,154 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="141" width="28" height="26" class="combo"/>
+<text x="252" y="154" class="combo tap">Hyper+V</text>
+</g>
+<g class="combo combopos-11">
+<path d="M812,42 l-37,0" class="combo"/>
+<path d="M812,42 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="29" width="28" height="26" class="combo"/>
+<text x="812" y="42" class="combo tap">Hyper+O</text>
+</g>
+<g class="combo combopos-12">
+<path d="M812,98 l-37,0" class="combo"/>
+<path d="M812,98 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="85" width="28" height="26" class="combo"/>
+<text x="812" y="98" class="combo tap">Hyper+L</text>
+</g>
+<g class="combo combopos-13">
+<path d="M812,154 l-37,0" class="combo"/>
+<path d="M812,154 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="141" width="28" height="26" class="combo"/>
+<text x="812" y="154" class="combo tap">Hyper+M</text>
 </g>
 </g>
 </g>
@@ -826,6 +970,78 @@ path.combo { stroke: #7f7f7f; }
 <tspan x="224" dy="-0.6em">Caps</tspan><tspan x="224" dy="1.2em">Lock</tspan>
 </text>
 </g>
+<g class="combo combopos-2">
+<path d="M812,93 l-37,3" class="combo"/>
+<path d="M812,93 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="80" width="28" height="26" class="combo"/>
+<text x="812" y="93" class="combo tap">Hyper+G</text>
+</g>
+<g class="combo combopos-3">
+<path d="M252,93 l-37,3" class="combo"/>
+<path d="M252,93 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="80" width="28" height="26" class="combo"/>
+<text x="252" y="93" class="combo tap">Hyper+F</text>
+</g>
+<g class="combo combopos-4">
+<path d="M812,37 l-37,3" class="combo"/>
+<path d="M812,37 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="24" width="28" height="26" class="combo"/>
+<text x="812" y="37" class="combo tap">Hyper+T</text>
+</g>
+<g class="combo combopos-5">
+<path d="M252,37 l-37,3" class="combo"/>
+<path d="M252,37 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="24" width="28" height="26" class="combo"/>
+<text x="252" y="37" class="combo tap">Hyper+C</text>
+</g>
+<g class="combo combopos-6">
+<path d="M812,149 l-37,3" class="combo"/>
+<path d="M812,149 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="136" width="28" height="26" class="combo"/>
+<text x="812" y="149" class="combo tap">Hyper+A</text>
+</g>
+<g class="combo combopos-7">
+<path d="M252,149 l-37,3" class="combo"/>
+<path d="M252,149 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="136" width="28" height="26" class="combo"/>
+<text x="252" y="149" class="combo tap">Hyper+B</text>
+</g>
+<g class="combo combopos-8">
+<path d="M252,42 l-37,0" class="combo"/>
+<path d="M252,42 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="29" width="28" height="26" class="combo"/>
+<text x="252" y="42" class="combo tap">Hyper+W</text>
+</g>
+<g class="combo combopos-9">
+<path d="M252,98 l-37,0" class="combo"/>
+<path d="M252,98 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="85" width="28" height="26" class="combo"/>
+<text x="252" y="98" class="combo tap">Hyper+S</text>
+</g>
+<g class="combo combopos-10">
+<path d="M252,154 l-37,0" class="combo"/>
+<path d="M252,154 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="141" width="28" height="26" class="combo"/>
+<text x="252" y="154" class="combo tap">Hyper+V</text>
+</g>
+<g class="combo combopos-11">
+<path d="M812,42 l-37,0" class="combo"/>
+<path d="M812,42 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="29" width="28" height="26" class="combo"/>
+<text x="812" y="42" class="combo tap">Hyper+O</text>
+</g>
+<g class="combo combopos-12">
+<path d="M812,98 l-37,0" class="combo"/>
+<path d="M812,98 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="85" width="28" height="26" class="combo"/>
+<text x="812" y="98" class="combo tap">Hyper+L</text>
+</g>
+<g class="combo combopos-13">
+<path d="M812,154 l-37,0" class="combo"/>
+<path d="M812,154 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="141" width="28" height="26" class="combo"/>
+<text x="812" y="154" class="combo tap">Hyper+M</text>
+</g>
 </g>
 </g>
 <g transform="translate(30, 1025)" class="layer-adjust">
@@ -1030,6 +1246,78 @@ path.combo { stroke: #7f7f7f; }
 <text x="224" y="108" class="combo tap">
 <tspan x="224" dy="-0.6em">Caps</tspan><tspan x="224" dy="1.2em">Lock</tspan>
 </text>
+</g>
+<g class="combo combopos-2">
+<path d="M812,93 l-37,3" class="combo"/>
+<path d="M812,93 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="80" width="28" height="26" class="combo"/>
+<text x="812" y="93" class="combo tap">Hyper+G</text>
+</g>
+<g class="combo combopos-3">
+<path d="M252,93 l-37,3" class="combo"/>
+<path d="M252,93 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="80" width="28" height="26" class="combo"/>
+<text x="252" y="93" class="combo tap">Hyper+F</text>
+</g>
+<g class="combo combopos-4">
+<path d="M812,37 l-37,3" class="combo"/>
+<path d="M812,37 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="24" width="28" height="26" class="combo"/>
+<text x="812" y="37" class="combo tap">Hyper+T</text>
+</g>
+<g class="combo combopos-5">
+<path d="M252,37 l-37,3" class="combo"/>
+<path d="M252,37 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="24" width="28" height="26" class="combo"/>
+<text x="252" y="37" class="combo tap">Hyper+C</text>
+</g>
+<g class="combo combopos-6">
+<path d="M812,149 l-37,3" class="combo"/>
+<path d="M812,149 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="798" y="136" width="28" height="26" class="combo"/>
+<text x="812" y="149" class="combo tap">Hyper+A</text>
+</g>
+<g class="combo combopos-7">
+<path d="M252,149 l-37,3" class="combo"/>
+<path d="M252,149 l37,3" class="combo"/>
+<rect rx="6" ry="6" x="238" y="136" width="28" height="26" class="combo"/>
+<text x="252" y="149" class="combo tap">Hyper+B</text>
+</g>
+<g class="combo combopos-8">
+<path d="M252,42 l-37,0" class="combo"/>
+<path d="M252,42 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="29" width="28" height="26" class="combo"/>
+<text x="252" y="42" class="combo tap">Hyper+W</text>
+</g>
+<g class="combo combopos-9">
+<path d="M252,98 l-37,0" class="combo"/>
+<path d="M252,98 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="85" width="28" height="26" class="combo"/>
+<text x="252" y="98" class="combo tap">Hyper+S</text>
+</g>
+<g class="combo combopos-10">
+<path d="M252,154 l-37,0" class="combo"/>
+<path d="M252,154 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="238" y="141" width="28" height="26" class="combo"/>
+<text x="252" y="154" class="combo tap">Hyper+V</text>
+</g>
+<g class="combo combopos-11">
+<path d="M812,42 l-37,0" class="combo"/>
+<path d="M812,42 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="29" width="28" height="26" class="combo"/>
+<text x="812" y="42" class="combo tap">Hyper+O</text>
+</g>
+<g class="combo combopos-12">
+<path d="M812,98 l-37,0" class="combo"/>
+<path d="M812,98 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="85" width="28" height="26" class="combo"/>
+<text x="812" y="98" class="combo tap">Hyper+L</text>
+</g>
+<g class="combo combopos-13">
+<path d="M812,154 l-37,0" class="combo"/>
+<path d="M812,154 l37,0" class="combo"/>
+<rect rx="6" ry="6" x="798" y="141" width="28" height="26" class="combo"/>
+<text x="812" y="154" class="combo tap">Hyper+M</text>
 </g>
 </g>
 </g>

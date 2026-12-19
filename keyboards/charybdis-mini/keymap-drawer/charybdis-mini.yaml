@@ -257,6 +257,30 @@ combos:
   k: Sft+Caps Lock
 - p: [13, 16]
   k: '&latin_home'
+- p: [19, 20, 21]
+  k: Hyper+G
+- p: [14, 15, 16]
+  k: Hyper+F
+- p: [7, 8, 9]
+  k: Hyper+T
+- p: [2, 3, 4]
+  k: Hyper+C
+- p: [31, 32, 33]
+  k: Hyper+A
+- p: [26, 27, 28]
+  k: Hyper+B
+- p: [2, 4]
+  k: Hyper+W
+- p: [14, 16]
+  k: Hyper+S
+- p: [26, 28]
+  k: Hyper+V
+- p: [7, 9]
+  k: Hyper+O
+- p: [19, 21]
+  k: Hyper+L
+- p: [31, 33]
+  k: Hyper+M
 - p: [39, 40]
   k: RSHIFT
 - p: [31, 34]

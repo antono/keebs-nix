@@ -185,3 +185,27 @@ combos:
   k: Sft+Caps Lock
 - p: [15, 18]
   k: Caps Lock
+- p: [21, 22, 23]
+  k: Hyper+G
+- p: [16, 17, 18]
+  k: Hyper+F
+- p: [8, 9, 10]
+  k: Hyper+T
+- p: [3, 4, 5]
+  k: Hyper+C
+- p: [33, 34, 35]
+  k: Hyper+A
+- p: [28, 29, 30]
+  k: Hyper+B
+- p: [3, 5]
+  k: Hyper+W
+- p: [16, 18]
+  k: Hyper+S
+- p: [28, 30]
+  k: Hyper+V
+- p: [8, 10]
+  k: Hyper+O
+- p: [21, 23]
+  k: Hyper+L
+- p: [33, 35]
+  k: Hyper+M
