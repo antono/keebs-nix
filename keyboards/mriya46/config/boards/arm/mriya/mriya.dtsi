@@ -38,6 +38,9 @@
 	kscan0: kscan {
 		compatible = "zmk,kscan-gpio-matrix";
 		label = "KSCAN";
+		// Required for waking from deep sleep (CONFIG_ZMK_SLEEP), per
+		// docs/features/low-power-states.md; harmless without it.
+		wakeup-source;
 
 		diode-direction = "col2row";
 		row-gpios
